@@ -2,7 +2,12 @@
   "redirects": [
     {
       "source": "/admin",
-      "destination": "/admin/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/",
       "permanent": false
     }
   ],
